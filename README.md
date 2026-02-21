@@ -37,27 +37,31 @@ The LLM is used for:
 
 **Example flow:**
 
-```text
+
 User: "Write a short note about deep learning"
 → Sent to LLM
 → AI generates content
 → Output is typed or copied automatically
+
 2️⃣ Natural Language Intent Understanding
 
 File: core/intent_parser.py
 
 This layer converts free-form human language into structured, machine-readable intents.
-
+```
 "open chrome"        → open_app
 "close notepad"      → close_app
 "new tab"            → tab_control
 "write an essay"     → ai_generation
+```
 
 This is rule-based NLP combined with LLM fallback, a common real-world AI pattern.
 
 3️⃣ Agentic Orchestration (AI + Tools)
 
+```
 File: core/orchestrator.py
+```
 
 The orchestrator:
 
@@ -69,6 +73,7 @@ Manages application state (thinking, speaking, idle)
 
 Connects AI reasoning with real system actions
 
+```
 Voice / Text Input
         ↓
 Speech-to-Text
@@ -81,18 +86,18 @@ Orchestrator
         ↓
 Text-to-Speech + GUI
 
+```
+
 This makes the assistant agentic, not reactive.
 
 4️⃣ Voice AI Interface
 
 Files:
-
+```
 core/stt_engine.py
 
-
-
 core/tts_engine.py
-
+```
 Capabilities:
 
 Speech-to-Text for commands
@@ -102,7 +107,7 @@ Text-to-Speech for responses
 Hotkey-based voice triggering
 
 Real-time voice interaction
-
+```
 📁 Project Structure
 personal_ai_assistant/
 ├── core/
@@ -132,12 +137,15 @@ personal_ai_assistant/
 ├── main.py
 ├── requirements.txt
 └── README.md
+```
 🚀 How to Run
+```
 python main.py
-
+```
 Activate voice input using:
-
+```
 Ctrl + Space
+```
 🔮 Future Enhancements
 
 Wake-word detection
@@ -153,9 +161,8 @@ Messaging automation (WhatsApp, etc.)
 Cross-platform support
 
 📜 License
-
+```
 MIT License © 2026
+```
 
-
----
 
